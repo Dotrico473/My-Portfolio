@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frico's portfolio</title>
+    <link rel="icon" type="image/jpeg" href="src/images/profile_avt.jpg" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav">
+        <div class="nav-brand">Frico's portfolio</div>
+        <ul class="nav-menu">
+          <li><a id="nav-home" href="#home" class="nav-link">Trang chủ</a></li>
+          <li>
+            <a id="nav-about" href="#about" class="nav-link">Giới thiệu</a>
+          </li>
+          <li>
+            <a id="nav-experience" href="#experience" class="nav-link"
+              >Kinh nghiệm</a
+            >
+          </li>
+          <li>
+            <a id="nav-projects" href="#projects" class="nav-link">Dự án</a>
+          </li>
+          <li class="nav-item-contact">
+            <a id="nav-contact" href="#contact" class="nav-link">Liên hệ</a>
+          </li>
+          <li class="nav-item-lang">
+            <button
+              id="lang-btn"
+              class="nav-lang-btn"
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-controls="lang-menu"
+              title="Change language"
+            >
+              <i class="fas fa-globe"></i>
+            </button>
+            <ul
+              id="lang-menu"
+              class="lang-menu"
+              role="menu"
+              aria-label="Language selector"
+            >
+              <li role="menuitem">
+                <button class="lang-option" data-lang="vi">Tiếng Việt</button>
+              </li>
+              <li role="menuitem">
+                <button class="lang-option" data-lang="en">English</button>
+              </li>
+              <li role="menuitem">
+                <button class="lang-option" data-lang="ja">日本語</button>
+              </li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="nav-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-text">
+              <h1 class="hero-title">
+                <span id="hero-greeting">Xin chào,</span> <br /><span id="hero-intro">Tôi là</span> <span class="highlight">Đỗ Trí Cơ</span>
+              </h1>
+              <p id="hero-subtitle" class="hero-subtitle">Người đang học hỏi</p>
+              <p id="hero-description" class="hero-description">
+                "Continuous improvement is better than delayed perfection"
+              </p>
+              <div class="hero-buttons">
+                <a id="hero-contact-btn" href="#contact" class="btn btn-primary"
+                  >Liên hệ</a
+                >
+                <a
+                  id="hero-projects-btn"
+                  href="#projects"
+                  class="btn btn-secondary"
+                  >Xem dự án</a
+                >
+              </div>
+            </div>
+            <div class="hero-image">
+              <div class="profile-avatar">
+                <img
+                  id="avatar-img"
+                  src="src/images/profile_avt.jpg"
+                  alt="Avatar"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about">
+        <div class="container">
+          <h2 id="about-title" class="section-title">Giới thiệu</h2>
+          <div class="about-content">
+            <div class="about-text">
+              <p id="about-text">Đang tải...</p>
+              <div class="skills">
+                <h3 id="skills-heading">Kỹ năng</h3>
+                <div id="skills-container" class="skills-grid">
+                  <!-- Skills will be loaded here -->
+                </div>
+              </div>
+            </div>
+            <div class="about-info">
+              <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <span id="email">Đang tải...</span>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-phone"></i>
+                <span id="phone">Đang tải...</span>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span id="location">Đang tải...</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section id="experience" class="experience">
+        <div class="container">
+          <h2 id="experience-title" class="section-title">
+            Kinh nghiệm & Học vấn
+          </h2>
+          <div class="timeline">
+            <div class="timeline-section">
+              <h3 id="work-experience-heading">Kinh nghiệm làm việc</h3>
+              <div id="work-experience" class="timeline-items">
+                <!-- Work experience will be loaded here -->
+              </div>
+            </div>
+            <div class="timeline-section">
+              <h3 id="education-heading">Học vấn</h3>
+              <div id="education" class="timeline-items">
+                <!-- Education will be loaded here -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="projects">
+        <div class="container">
+          <h2 id="projects-title" class="section-title">Dự án</h2>
+          <div id="projects-container" class="projects-grid">
+            <!-- Projects will be loaded here -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact">
+        <div class="container">
+          <h2 id="contact-title" class="section-title">Liên hệ</h2>
+          <div class="contact-content">
+            <div class="contact-info">
+              <h3 id="contact-heading">Hãy kết nối với tôi</h3>
+              <p id="contact-paragraph">
+                Bạn có muốn thảo luận về dự án hoặc cơ hội hợp tác? Hãy liên hệ
+                với tôi!
+              </p>
+              <div class="social-links" id="social-links">
+                <!-- Social links will be loaded here -->
+              </div>
+            </div>
+            <div class="contact-form">
+              <form id="contact-form">
+                <div class="form-group">
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Họ và tên"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <input
+                    type="email"
+                    id="email-form"
+                    name="email"
+                    placeholder="Email"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Nhập tin nhắn của bạn ...""
+                    rows="5"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">
+                  Gửi tin nhắn
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2024 MyProfile. Được tạo bởi Node.js & Express.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
